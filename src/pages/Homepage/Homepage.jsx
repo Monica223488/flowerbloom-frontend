@@ -1,7 +1,9 @@
 import { useEffect, useState } from "react";
 import axios from "axios";
 import styles from './Homepage.module.css';
-const trefleApiKey = import.meta.env.VITE_TREFLE_API_KEY;
+import PlantContainer from '../../components/PlantContainer/PlantContainer.jsx';
+import Header from '../../components/Header/Header.jsx';
+import Footer from '../../components/Footer/Footer.jsx';
 
 function Homepage() {
     const [plants, setPlants] = useState([]);
@@ -15,7 +17,7 @@ function Homepage() {
                 toggleError(false);
 
                 const { data } = await axios.get(
-                    `https://trefle.io/api/v1/plants?token=${trefleApiKey}`,
+                    "http://localhost:8080/api/plants",
                     {
                         signal: controller.signal
                     }
@@ -38,20 +40,10 @@ function Homepage() {
 
     return (
         <>
-            <h2>Planten</h2>
-            {plants.map((plant) => (
-                <div key={plant.id}>
-                    <h3>{plant.common_name}</h3>
-                    <p>{plant.scientific_name[0]}</p>
-
-                    {plant.default_image && (
-                        <img
-                            src={plant.default_image.small_url}
-                            alt={plant.common_name}
-                        />
-                    )}
-                </div>
-            ))}
+            <Header title="Plants"></Header>
+            <main>
+                <PlantContainer plants={plants} />
+            </main>
         </>
     );
 }
