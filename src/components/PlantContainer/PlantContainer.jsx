@@ -1,5 +1,5 @@
 import styles from  './PlantContainer.module.css';
-import Plant from '../Plant/Plant.jsx';
+import PlantCard from '../PlantCard/PlantCard.jsx';
 
 function PlantContainer({plants}) {
 
@@ -8,7 +8,7 @@ function PlantContainer({plants}) {
         <>
             <article className={styles['plant-container']}>
                 {plants.map((plant, index) => (
-                    <Plant
+                    <PlantCard
                         key={plant.id}
                         plant={plant}
                         index={index}

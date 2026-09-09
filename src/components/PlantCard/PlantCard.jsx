@@ -1,10 +1,12 @@
-import styles from  './Plant.module.css';
+import styles from './PlantCard.module.css';
+import {Link} from 'react-router-dom';
 
-function Plant({plant, index}) {
+function PlantCard({plant, index}) {
     const pathId = `leaf-path-${plant.id}`;
 
     return (
         <>
+            <Link to={`/plants/${plant.id}`}>
             <article className={styles['plant-tile']}
                 style={{animationDelay: `${index * 0.15}s`}}
                      >
@@ -30,8 +32,9 @@ function Plant({plant, index}) {
                     </text>
                 </svg>
             </article>
+            </Link>
         </>
     )
 }
 
-export default Plant;
+export default PlantCard;
