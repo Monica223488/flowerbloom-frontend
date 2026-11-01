@@ -1,7 +1,14 @@
 import styles from './PlantCard.module.css';
 import {Link} from 'react-router-dom';
+import type {Plant} from '../../types/Plant';
 
-function PlantCard({plant, index}) {
+type PlantCardProps = {
+    plant: Plant;
+    index: number;
+}
+
+
+function PlantCard({plant, index}:PlantCardProps) {
     const pathId = `leaf-path-${plant.id}`;
 
     return (
@@ -12,7 +19,7 @@ function PlantCard({plant, index}) {
                      >
                 <h2>{plant.common_name}</h2>
                 <p>{plant.scientific_name}</p>
-            <img src={plant.image_url} alt={plant.common_name ?? plant.scientific_name}/>
+            <img src={plant.image_url ?? undefined} alt={plant.common_name ?? plant.scientific_name}/>
 
                 <svg
                     className={styles['plant-title']}

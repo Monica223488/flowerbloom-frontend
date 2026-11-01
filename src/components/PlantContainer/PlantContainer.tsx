@@ -1,7 +1,12 @@
 import styles from  './PlantContainer.module.css';
-import PlantCard from '../PlantCard/PlantCard.jsx';
+import PlantCard from '../PlantCard/PlantCard';
+import type {Plant} from '../../types/Plant';
 
-function PlantContainer({plants}) {
+type PlantContainerProps= {
+    plants: Plant[];
+}
+
+function PlantContainer({plants}:PlantContainerProps) {
 
 
     return (

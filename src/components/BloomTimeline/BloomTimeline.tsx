@@ -2,9 +2,7 @@ import styles from './BloomTimeline.module.css';
 
 function BloomTimeline() {
 
-    return (
-    <></>
-);
+    return null;
 }
 
 export default BloomTimeline;

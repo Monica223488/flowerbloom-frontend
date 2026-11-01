@@ -1,11 +1,13 @@
 import styles from  './Footer.module.css';
 
-function Footer(text) {
+
+function Footer() {
 
 
     return (
         <div className={styles['footer-tile']}>
-            <h1>Plants</h1>
+            <h2>Over FlowerBloom</h2>
+            <p>Ontdek wanneer planten bloeien.</p>
         </div>
     )
 }

@@ -1,6 +1,10 @@
 import styles from  './Header.module.css';
 
-function Header({title}) {
+type HeaderProps = {
+    title: string;
+}
+
+function Header({title}:HeaderProps) {
 
 
     return (
