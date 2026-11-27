@@ -10,7 +10,7 @@ function PlantDetail() {
 
     return (
         <main className={styles['plant-detail']}>
-            <h1>Plant detail</h1>
+            <h1>Planten details</h1>
         </main>
     );
 }

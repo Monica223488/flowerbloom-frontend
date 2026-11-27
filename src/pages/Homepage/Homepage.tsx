@@ -45,7 +45,7 @@ function Homepage() {
 
     return (
         <>
-            <Header title="Plants"></Header>
+            <Header title="Planten"></Header>
             <main>
                 {error && <p>De planten konden niet worden geladen.</p>}
                 <PlantContainer plants={plants} />

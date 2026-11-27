@@ -4,19 +4,27 @@ h2 {
 
 .plant-tile {
     background-color: var(--color4);
-    width: 250px;
-    aspect-ratio: 3 / 4;
+    height: 400px;
+    width: 400px;
+    border-radius: 20px 20px 20px 20px;
     overflow: hidden;
     flex-shrink: 0;
     opacity: 0;
     transform: scale(0);
     animation: grow 0.7s ease-out forwards;
     position: relative;
-    overflow: hidden;
 }
 
+.plant-tile img {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 110px 0 110px 0;
+}
+
+
 .plant-tile:nth-child(odd) {
-    border-radius: 80% 0 80% 0;
+    border-radius: 55% 0 55% 0;
 }
 
 .plant-tile:nth-child(even) {
